@@ -1,0 +1,22 @@
+<Window x:Class="AURA.UI.Views.SettingsWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="AURA Settings" Height="400" Width="300"
+        WindowStartupLocation="CenterScreen">
+    <Grid Margin="10">
+        <StackPanel>
+            <TextBlock Text="Settings" FontSize="20" FontWeight="Bold" Margin="0,0,0,10"/>
+            
+            <TextBlock Text="LLM Endpoint:" />
+            <TextBox x:Name="EndpointTextBox" Margin="0,0,0,10"/>
+
+            <TextBlock Text="Model ID:" />
+            <TextBox x:Name="ModelTextBox" Margin="0,0,0,10"/>
+
+            <TextBlock Text="Hotkey:" />
+            <TextBox x:Name="HotkeyTextBox" Margin="0,0,0,10"/>
+            
+            <Button Content="Save" Width="100" HorizontalAlignment="Right" Click="SaveButton_Click"/>
+        </StackPanel>
+    </Grid>
+</Window>

@@ -1,0 +1,31 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseWPF>true</UseWPF>
+    <RootNamespace>AURA.UI</RootNamespace>
+    <Description>A.U.R.A. Desktop UI — Particle Avatar, Chat Overlay, System Tray</Description>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\AURA.Core\AURA.Core.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <!-- WebView2 for Three.js avatar rendering -->
+    <PackageReference Include="Hardcodet.NotifyIcon.Wpf" Version="2.0.1" />
+    <PackageReference Include="Microsoft.Web.WebView2" Version="1.0.3240.44" />
+    <PackageReference Include="Serilog" Version="4.3.1" />
+
+    <!-- System tray icon -->
+  </ItemGroup>
+
+  <!-- Include Avatar web assets as content -->
+  <ItemGroup>
+    <Content Include="Avatar\**\*" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+
+</Project>

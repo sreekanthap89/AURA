@@ -1,0 +1,7 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/AURA.Core/AURA.Core.csproj" />
+    <Project Path="src/AURA.Plugins/AURA.Plugins.csproj" />
+    <Project Path="src/AURA.UI/AURA.UI.csproj" />
+  </Folder>
+</Solution>

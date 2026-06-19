@@ -1,0 +1,17 @@
+<Window x:Class="AURA.UI.Views.AvatarWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:wv2="clr-namespace:Microsoft.Web.WebView2.Wpf;assembly=Microsoft.Web.WebView2.Wpf"
+        xmlns:views="clr-namespace:AURA.UI.Views"
+        Title="AURA" Height="800" Width="400"
+        WindowStyle="None" AllowsTransparency="True" Background="Transparent"
+        Topmost="True" ShowInTaskbar="False"
+        MouseLeftButtonDown="Window_MouseLeftButtonDown">
+    <Grid>
+        <wv2:WebView2 x:Name="AvatarView"
+                      Visibility="Collapsed"
+                      DefaultBackgroundColor="Transparent" />
+
+        <views:ChatOverlay x:Name="ChatUI" Margin="10" />
+    </Grid>
+</Window>
